@@ -1,0 +1,1 @@
+Requisito: Calcular la nota final, se aprueba con minimo 3.0
